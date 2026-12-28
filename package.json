@@ -14,7 +14,7 @@
     "build": "npm run prepare:workspace && npm run build:app",
     "build:browser-wasm": "node ./scripts/sync-bridge-wasm.mjs",
     "typecheck:local": "bunx tsc --noEmit",
-    "typecheck": "npm run prepare:workspace && npm run typecheck:local",
+    "typecheck": "npm run prepare:workspace && npm run typecheck:local -- --incremental",
     "test:unit:raw": "vitest run",
     "test:unit:fast": "npm run prepare:workspace && npm run typecheck:local && npm run test:unit:raw",
     "test:unit": "npm run prepare:workspace && npm run typecheck:local && npm run test:unit:raw",
